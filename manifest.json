@@ -1,0 +1,46 @@
+{
+  "exported_at_utc": "2026-12-05T22:58:49.883448+00:00",
+  "source_commit": "1c4200cd9ac2d31bc18535c69db0faa5aac91941",
+  "row_counts": {
+    "crm_activity": 12,
+    "crm_attendance": 3,
+    "crm_book_stock": 1,
+    "crm_daily_admissions": 0,
+    "crm_hr_cvs": 0,
+    "crm_hr_records": 1,
+    "crm_login_policy": 0,
+    "crm_pdf_files": 3,
+    "crm_records": 2,
+    "crm_work_presence": 41
+  },
+  "all_returned_database_rows_included": true,
+  "live_read_consistency": "Tables were read sequentially or in parallel without a database-wide snapshot lock.",
+  "uploads": [
+    {
+      "type": "media",
+      "id": "01aa6409-059c-48e1-9798-2af3d3aa0fca",
+      "filename": "Invoice - 0002.pdf",
+      "size": 32903,
+      "storage_key": "crm-pdfs/01aa6409-059c-48e1-9798-2af3d3aa0fca.pdf",
+      "included": false
+    },
+    {
+      "type": "media",
+      "id": "09f4f8c1-fb63-4604-a56e-ea4b892e56b1",
+      "filename": "lekcjia 1.1.mp4",
+      "size": 38298125,
+      "storage_key": "crm-media/09f4f8c1-fb63-4604-a56e-ea4b892e56b1.mp4",
+      "included": false
+    },
+    {
+      "type": "media",
+      "id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "filename": "ENGLISH B1 COVER.png",
+      "size": 1759250,
+      "storage_key": "crm-media/e0d8e88f-a528-4337-9665-960a4721a59d.png",
+      "included": false
+    }
+  ],
+  "supabase_auth_users_included": false,
+  "upload_instructions": "Run python download_uploads.py after extraction and sign in with your own manager account. An installed Python 3 is required."
+}

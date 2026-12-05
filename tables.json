@@ -1,0 +1,551 @@
+{
+  "crm_activity": [
+    {
+      "id": "04b2eacc-6801-4879-8cce-a5660370faee",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T12:27:22.884Z"
+    },
+    {
+      "id": "112f517b-1719-4ce1-bd00-1e57b3c25cf1",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "create",
+      "kind": "sales_order",
+      "entity_id": "5b6abc18-c32b-4615-811e-69db9d40c2ac",
+      "label": "ب",
+      "at": "2026-11-10T02:56:31.944Z"
+    },
+    {
+      "id": "2a51f107-8702-4bb2-bf69-ede695db00fe",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T02:39:21.353Z"
+    },
+    {
+      "id": "2c1423f0-4e25-4daf-a6c0-34f86e5a3418",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-11T12:53:26.657Z"
+    },
+    {
+      "id": "2edc0491-c226-4819-bc2a-02ae09fb4fb9",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T03:02:16.919Z"
+    },
+    {
+      "id": "354fd6c1-4b3b-453a-a761-1f295dbac4f8",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T03:22:25.220Z"
+    },
+    {
+      "id": "409a88a8-82f4-4b70-b5bd-2fd294feb0ae",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "create",
+      "kind": "hr_order",
+      "entity_id": "01fc20b4b978c8af924cdcc4002ebfeb",
+      "label": "ahmed",
+      "at": "2026-11-11T12:24:47.467Z"
+    },
+    {
+      "id": "47b3cc02-705f-4143-b7da-d2cdebbb3712",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T02:39:33.572Z"
+    },
+    {
+      "id": "533cff12-8a32-4b49-884f-4b879ba3b25f",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "update",
+      "kind": "sales_order",
+      "entity_id": "5b6abc18-c32b-4615-811e-69db9d40c2ac",
+      "label": "ب",
+      "at": "2026-11-10T02:58:03.030Z"
+    },
+    {
+      "id": "56ae8a95-9bab-4807-bce1-690a802ce3d9",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T01:21:52.015Z"
+    },
+    {
+      "id": "9dc5ab3d-39b0-47a4-85be-485e8111b5ea",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T03:22:39.378Z"
+    },
+    {
+      "id": "b8313590-db3d-42df-82b7-cc424d0e1b33",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "action": "access",
+      "kind": "media",
+      "entity_id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "label": "ENGLISH B1 COVER.png",
+      "at": "2026-11-10T12:27:53.310Z"
+    }
+  ],
+  "crm_attendance": [
+    {
+      "id": "76c9d3da-10ee-46bd-8697-e5054f93c497",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "check_in": "2026-11-04T03:44:07.752Z",
+      "check_out": "2026-11-04T03:44:48.109Z",
+      "open_key": null,
+      "location": "{\"status\":\"unavailable\"}"
+    },
+    {
+      "id": "88ad1d7f-0262-4c2d-9cc6-085d3a7ca05f",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "check_in": "2026-11-10T02:15:33.634Z",
+      "check_out": null,
+      "open_key": "ahmed.lingovato2025@gmail.com",
+      "location": "{\"status\":\"denied\"}"
+    },
+    {
+      "id": "b7aa40d1-0125-41d3-a5ee-164297bed446",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "check_in": "2026-11-04T03:44:51.105Z",
+      "check_out": "2026-11-04T03:45:16.029Z",
+      "open_key": null,
+      "location": "{\"status\":\"denied\"}"
+    }
+  ],
+  "crm_book_stock": [
+    {
+      "id": "dc0ff4b2-1498-4fa9-9e44-e62925edda61",
+      "title": "Lingo English 1",
+      "quantity": 5,
+      "enabled": 1,
+      "version": 0
+    }
+  ],
+  "crm_daily_admissions": [],
+  "crm_hr_cvs": [],
+  "crm_hr_records": [
+    {
+      "id": "01fc20b4b978c8af924cdcc4002ebfeb",
+      "kind": "order",
+      "data": "{\"id\":\"01fc20b4b978c8af924cdcc4002ebfeb\",\"kind\":\"order\",\"name\":\"ahmed\",\"phone\":\"0444444\",\"date\":\"2026-11-11\",\"address\":\"rrrrrrrrrrrrrrrr\",\"items\":\"rrrrrrr\",\"amount\":300,\"status\":\"not_received\"}",
+      "created_at": "2026-11-11T12:24:47.467Z",
+      "updated_at": "2026-11-11T12:24:47.467Z"
+    }
+  ],
+  "crm_login_policy": [],
+  "crm_pdf_files": [
+    {
+      "id": "01aa6409-059c-48e1-9798-2af3d3aa0fca",
+      "name": "Invoice - 0002",
+      "filename": "Invoice - 0002.pdf",
+      "storage_key": "crm-pdfs/01aa6409-059c-48e1-9798-2af3d3aa0fca.pdf",
+      "size": 32903,
+      "uploaded_by": "jonexr3@outlook.com",
+      "created_at": "2026-11-03T00:13:38.505Z",
+      "kind": "pdf",
+      "mime_type": "application/pdf"
+    },
+    {
+      "id": "09f4f8c1-fb63-4604-a56e-ea4b892e56b1",
+      "name": "lekcjia 1.1",
+      "filename": "lekcjia 1.1.mp4",
+      "storage_key": "crm-media/09f4f8c1-fb63-4604-a56e-ea4b892e56b1.mp4",
+      "size": 38298125,
+      "uploaded_by": "jonexr3@outlook.com",
+      "created_at": "2026-11-03T00:41:24.915Z",
+      "kind": "video",
+      "mime_type": "video/mp4"
+    },
+    {
+      "id": "e0d8e88f-a528-4337-9665-960a4721a59d",
+      "name": "ENGLISH B1 COVER",
+      "filename": "ENGLISH B1 COVER.png",
+      "storage_key": "crm-media/e0d8e88f-a528-4337-9665-960a4721a59d.png",
+      "size": 1759250,
+      "uploaded_by": "ahmed.lingovato2025@gmail.com",
+      "created_at": "2026-11-03T01:14:42.479Z",
+      "kind": "image",
+      "mime_type": "image/png"
+    }
+  ],
+  "crm_records": [
+    {
+      "id": "5b6abc18-c32b-4615-811e-69db9d40c2ac",
+      "kind": "sales_order",
+      "data": "{\"id\":\"5b6abc18-c32b-4615-811e-69db9d40c2ac\",\"kind\":\"sales_order\",\"name\":\"ب\",\"details\":\"ااا\",\"orderType\":\"books\",\"languages\":[\"es\"],\"country\":\"EG\",\"region\":\"BNS\",\"regionOther\":\"\",\"address\":\"اا\",\"phone\":\"ي\",\"amount\":999.99,\"notes\":\"\",\"date\":\"2026-11-10\",\"agent\":\"\"}"
+    },
+    {
+      "id": "7694523a6668254ed68e06efdb0d969c",
+      "kind": "product",
+      "data": "{\"id\":\"7694523a6668254ed68e06efdb0d969c\",\"kind\":\"product\",\"name\":\"كورس اللغة الإيطالية A1\",\"agent\":\"\",\"role\":\"sales\",\"enabled\":false,\"stage\":\"جديد\",\"source\":\"الموقع الإلكتروني\",\"type\":\"كورس مسجل\",\"value\":650,\"date\":\"2026-11-02\",\"time\":\"10:00\",\"language\":\"الإيطالية\",\"created\":\"2026-11-02\"}"
+    }
+  ],
+  "crm_work_presence": [
+    {
+      "id": "00d91a1f-e10a-4bae-bc5c-f48f0ad11e0e",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:25:23.776Z",
+      "seen": "2026-11-10T03:25:32.941Z",
+      "ended": null
+    },
+    {
+      "id": "042bd8c0-37e1-4253-a8e8-22224505d773",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:06:36.711Z",
+      "seen": "2026-11-11T13:07:30.299Z",
+      "ended": null
+    },
+    {
+      "id": "0576254c-d8b6-4c74-8eba-3538a0267a72",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:11:52.397Z",
+      "seen": "2026-11-10T03:11:59.863Z",
+      "ended": null
+    },
+    {
+      "id": "06456851-0ea3-4967-a0f7-eae1c090d1b3",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:25:03.391Z",
+      "seen": "2026-11-10T02:25:03.391Z",
+      "ended": null
+    },
+    {
+      "id": "0bad0118-a31d-4802-b486-605627645128",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:54:35.540Z",
+      "seen": "2026-11-10T02:58:41.807Z",
+      "ended": null
+    },
+    {
+      "id": "111f576b-9434-472a-a155-e04cac1007a8",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:54:33.031Z",
+      "seen": "2026-11-10T02:54:33.031Z",
+      "ended": null
+    },
+    {
+      "id": "14fe5cbc-743c-462a-b301-261a69488a0a",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T12:45:06.020Z",
+      "seen": "2026-11-10T12:45:06.020Z",
+      "ended": null
+    },
+    {
+      "id": "21d65277-2029-456e-98f2-a30b390c0f50",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T03:05:25.917Z",
+      "seen": "2026-11-10T03:05:25.917Z",
+      "ended": null
+    },
+    {
+      "id": "2691f098-57f4-4373-96f1-0e33ec922889",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:25:16.191Z",
+      "seen": "2026-11-10T02:25:16.191Z",
+      "ended": null
+    },
+    {
+      "id": "29ada761-1cab-4b0d-a37f-4e2c34dd0978",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:53:14.175Z",
+      "seen": "2026-11-10T02:53:14.175Z",
+      "ended": null
+    },
+    {
+      "id": "2c18c6be-d444-4a2f-a63c-6483d46d6927",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:19:15.305Z",
+      "seen": "2026-11-10T03:20:32.925Z",
+      "ended": null
+    },
+    {
+      "id": "3047f348-e0f4-4776-a345-dd69be43fd99",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:53:17.250Z",
+      "seen": "2026-11-10T02:53:17.250Z",
+      "ended": null
+    },
+    {
+      "id": "3fbd52eb-b1a1-49c6-846d-c296acc29339",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:53:06.349Z",
+      "seen": "2026-11-10T02:53:06.349Z",
+      "ended": null
+    },
+    {
+      "id": "4c4cf494-be6d-4523-bf4c-1f932b89834e",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:15:29.561Z",
+      "seen": "2026-11-11T13:16:08.232Z",
+      "ended": null
+    },
+    {
+      "id": "563c5c1a-1150-417d-8642-de75ade23bb9",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:12:02.919Z",
+      "seen": "2026-11-10T03:13:10.409Z",
+      "ended": null
+    },
+    {
+      "id": "57a92355-fa45-408a-a026-1a9f1465a122",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:44:31.674Z",
+      "seen": "2026-11-10T02:44:36.206Z",
+      "ended": null
+    },
+    {
+      "id": "702d681a-5450-48c4-9a90-f81ab232a37f",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T12:53:19.401Z",
+      "seen": "2026-11-11T13:00:46.473Z",
+      "ended": null
+    },
+    {
+      "id": "71892b20-a6c0-453c-89d3-0039675431cb",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:32:12.884Z",
+      "seen": "2026-11-11T13:33:27.740Z",
+      "ended": null
+    },
+    {
+      "id": "737d66b5-3bc6-4308-bd58-4c0d2baf7fe6",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T12:58:40.873Z",
+      "seen": "2026-11-10T13:07:43.088Z",
+      "ended": null
+    },
+    {
+      "id": "8a50d9f9-4dcf-497d-87bf-0293f7de4764",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:36:00.919Z",
+      "seen": "2026-11-11T13:36:16.523Z",
+      "ended": null
+    },
+    {
+      "id": "8b6af741-d5eb-4283-b4af-fc052daaf8f7",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T12:27:12.181Z",
+      "seen": "2026-11-10T12:41:12.122Z",
+      "ended": null
+    },
+    {
+      "id": "94969727-85f8-47c3-a43b-8c9f45865112",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:39:19.899Z",
+      "seen": "2026-11-10T02:40:31.398Z",
+      "ended": null
+    },
+    {
+      "id": "949e7e10-3277-4854-8e4b-eb81725d889e",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T12:13:01.865Z",
+      "seen": "2026-11-11T12:26:31.572Z",
+      "ended": null
+    },
+    {
+      "id": "9c550cf2-6e9d-4e51-b013-a5a759c949f9",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T03:01:58.219Z",
+      "seen": "2026-11-10T03:01:58.219Z",
+      "ended": null
+    },
+    {
+      "id": "a079e5ad-fba1-4774-8c2a-64bc0a3a6a1b",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:18:14.249Z",
+      "seen": "2026-11-11T13:18:27.065Z",
+      "ended": null
+    },
+    {
+      "id": "a3297442-1928-42b7-8dc5-a54bf9494a3f",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:02:06.651Z",
+      "seen": "2026-11-10T03:03:30.256Z",
+      "ended": null
+    },
+    {
+      "id": "bdd9d63a-eee2-41f3-b063-cf012749e195",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:25:32.280Z",
+      "seen": "2026-11-10T02:25:32.280Z",
+      "ended": null
+    },
+    {
+      "id": "c8d42a1d-9280-4e72-8a44-b8a7dd2065c7",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:44:46.585Z",
+      "seen": "2026-11-10T02:45:09.824Z",
+      "ended": null
+    },
+    {
+      "id": "ca855914-d27e-4508-be29-e451a2176c5b",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:13:04.015Z",
+      "seen": "2026-11-11T13:13:04.015Z",
+      "ended": null
+    },
+    {
+      "id": "cc32d6e6-0000-4dcc-8a3f-c9f27add4ebf",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:22:12.422Z",
+      "seen": "2026-11-10T03:22:32.990Z",
+      "ended": null
+    },
+    {
+      "id": "cfbfd594-019e-44fc-a7ac-1fd0900f34a0",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:54:28.326Z",
+      "seen": "2026-11-10T02:54:28.326Z",
+      "ended": null
+    },
+    {
+      "id": "d1aa2a6e-a1e6-4a40-b8dd-72ae82d9f53b",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T12:26:40.626Z",
+      "seen": "2026-11-11T12:31:49.940Z",
+      "ended": null
+    },
+    {
+      "id": "d643efb1-89a9-4f56-a5d3-90aadc73b314",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:49:04.629Z",
+      "seen": "2026-11-10T02:49:09.894Z",
+      "ended": null
+    },
+    {
+      "id": "d95df5ce-106c-4ba2-ae1b-4867c5359357",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:34:44.676Z",
+      "seen": "2026-11-10T02:34:44.676Z",
+      "ended": null
+    },
+    {
+      "id": "de56feee-4200-406c-91ad-dab55879fe78",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:26:20.720Z",
+      "seen": "2026-11-11T13:30:13.689Z",
+      "ended": null
+    },
+    {
+      "id": "e2954367-d5e5-4476-869f-f500f98ea5c5",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T03:11:53.094Z",
+      "seen": "2026-11-10T03:11:53.094Z",
+      "ended": null
+    },
+    {
+      "id": "ec185136-bf41-45ac-a392-c42531f45abc",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T13:21:03.339Z",
+      "seen": "2026-11-11T13:24:10.657Z",
+      "ended": null
+    },
+    {
+      "id": "ed674e1c-13a0-40d0-a404-38227ce46b6f",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T03:01:58.464Z",
+      "seen": "2026-11-10T03:02:00.906Z",
+      "ended": null
+    },
+    {
+      "id": "eec8e60b-d2d2-46ab-af64-d6e7bfbe696f",
+      "email": "jonexr3@outlook.com",
+      "name": "AccountHub",
+      "started": "2026-11-10T02:44:32.089Z",
+      "seen": "2026-11-10T02:44:38.055Z",
+      "ended": null
+    },
+    {
+      "id": "f157bb43-a74a-42d2-9f1c-b6303e9a8dd1",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-11T12:36:36.647Z",
+      "seen": "2026-11-11T12:36:36.647Z",
+      "ended": null
+    },
+    {
+      "id": "ffb7e37b-80c5-48ce-9016-942e7a380a07",
+      "email": "ahmed.lingovato2025@gmail.com",
+      "name": "Ahmed SALEH",
+      "started": "2026-11-10T02:34:57.055Z",
+      "seen": "2026-11-10T02:36:58.034Z",
+      "ended": null
+    }
+  ]
+}
